@@ -1,0 +1,8 @@
+flowchart TD
+    Create["Post Creation (Text, Media, Poll, Document, Article)"] --> Vis["Visibility Gate (Global / Connections)"]
+    Vis --> Cand["Candidate Pools: In-Network vs Out-of-Network"]
+    Cand --> Rank["Multi-Task Ranking (Long Dwell + Engagement)"]
+    Rank --> Surf1["Feed (/feed/foryou/ & /feed/network/)"]
+    Rank --> Surf2["Content Search (/search/results/content/)"]
+    Surf1 --> Meas["Analytics: Impressions (UTC) & Members Reached"]
+    Surf2 --> Meas

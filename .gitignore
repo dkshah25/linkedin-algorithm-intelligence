@@ -1,0 +1,6 @@
+.env*
+*.har
+node_modules/
+dist/
+.DS_Store
+

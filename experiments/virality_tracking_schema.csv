@@ -1,0 +1,6 @@
+post_id,published_at_utc,measurement_at_utc,window_hours,follower_count_at_pub,format,has_external_link,topic_category,hook_type,word_count,impressions_cum,members_reached_cum,in_network_impressions,out_of_network_impressions,reactions_cum,comments_cum,reposts_cum,negative_feedback_count,profile_views_delta,new_followers_delta,notes
+POST-001,2026-12-08T00:00:00Z,2026-12-08T01:00:00Z,1,0,text,false,engineering,question,150,,,,,,,,,,1h baseline
+POST-001,2026-12-08T00:00:00Z,2026-12-08T06:00:00Z,6,0,text,false,engineering,question,150,,,,,,,,,,6h baseline
+POST-001,2026-12-08T00:00:00Z,2026-12-09T00:00:00Z,24,0,text,false,engineering,question,150,,,,,,,,,,24h baseline
+POST-001,2026-12-08T00:00:00Z,2026-12-11T00:00:00Z,72,0,text,false,engineering,question,150,,,,,,,,,,72h baseline
+POST-001,2026-12-08T00:00:00Z,2026-12-15T00:00:00Z,168,0,text,false,engineering,question,150,,,,,,,,,,7d baseline
